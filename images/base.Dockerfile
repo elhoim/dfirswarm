@@ -24,7 +24,7 @@
 # their digests, the tag kept beside each for the reader. Both move on
 # purpose: the date by a monthly pull request (.github/workflows/apt-snapshot.yml),
 # the digests by scripts/apt-snapshot-bump.sh --digests.
-ARG APT_SNAPSHOT=20261030T000000Z
+ARG APT_SNAPSHOT=20261201T000000Z
 FROM debian:bookworm-slim@sha256:99c0b25c46d0214d5a2091092e7908907dcaecd6a962cde0ac700acee222b6f3 AS seekfix
 ARG APT_SNAPSHOT
 COPY debian-snapshot /tmp/debian-snapshot
